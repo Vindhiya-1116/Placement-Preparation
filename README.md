@@ -43,14 +43,8 @@ This repository documents my placement preparation journey as a Computer Science
 - Completed 7 Java practical programs
 - Solved 2 HackerRank challenges
 - Completed Introduction to GitHub course
-- Scored 50/50 in the final revision assessment
+- Completed final revision assessment
 - Practised professional self-introduction
-
-### Assessment Results
-- Technical revision: 20/20
-- Independent coding: 20/20
-- Aptitude revision: 10/10
-- Final revision score: 100%
 
 ## Coding Practice
 
