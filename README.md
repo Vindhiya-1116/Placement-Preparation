@@ -26,11 +26,7 @@ This repository documents my placement preparation journey as a Computer Science
 
 | Day | Topics | Status |
 | --- | --- | --- |
-| Day 01 | Java Fundamentals, Scanner, Number System, Computer Fundamentals, Git and GitHub | In Progress |
-
-## Day 1 - Java Fundamentals
-
-Status: Completed
+| Day 01 | Java and Computer Fundamentals, Number System, Git and GitHub | Completed |
 
 ### Topics Covered
 - Introduction to Java
